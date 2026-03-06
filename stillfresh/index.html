@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Still Fresh - Nature's Sweetness, Preserved</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/stillfresh.css">
+</head>
+<body data-page="home">
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="container">
+      <a href="index.html" class="nav-logo"><img src="Still Fresh Final Logo.png" alt="Still Fresh Naturals"></a>
+      <div class="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+      </div>
+      <div class="nav-right">
+        <a href="cart.html" class="cart-link">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 10.5V6a3.75 3.75 0 1 0-7.5 0v4.5m11.356-1.993 1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 0 1-1.12-1.243l1.264-12A1.125 1.125 0 0 1 5.513 7.5h12.974c.576 0 1.059.435 1.119 1.007ZM8.625 10.5a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm7.5 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Z"/></svg>
+          <span class="cart-badge"></span>
+        </a>
+        <button class="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu">
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="about.html">About</a>
+    <a href="cart.html">Cart</a>
+  </div>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <h1>Nature's Sweetness,<br><span>Preserved</span></h1>
+      <p>Premium dehydrated fruits sourced directly from local farmers in Sikkim, India. Pure taste, zero preservatives.</p>
+      <div class="hero-btns">
+        <a href="products.html" class="btn btn-primary">Shop Now</a>
+        <a href="about.html" class="btn btn-secondary">Our Story</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Products -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-label">Bestsellers</span>
+        <h2>Our Most Loved Fruits</h2>
+        <p>Hand-picked favorites from our collection, loved by thousands across India.</p>
+      </div>
+      <div class="products-grid featured-grid"></div>
+      <div style="text-align:center;margin-top:2.5rem">
+        <a href="products.html" class="btn btn-secondary">View All Products</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Story Teaser -->
+  <section class="section fade-in">
+    <div class="container">
+      <div class="story-teaser">
+        <span class="section-label">Our Roots</span>
+        <h2>From Sikkim's Hills to Your Home</h2>
+        <p>We work directly with farming families in Sikkim, ensuring fair prices and sustainable practices. Every bite supports the livelihoods of local communities nestled in the Himalayas.</p>
+        <a href="about.html" class="btn btn-green">Learn More</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust Badges -->
+  <section class="section">
+    <div class="container">
+      <div class="trust-grid">
+        <div class="trust-item fade-in">
+          <div class="trust-icon">&#127807;</div>
+          <h4>100% Natural</h4>
+          <p>No artificial flavors, colors, or sweeteners. Just pure fruit.</p>
+        </div>
+        <div class="trust-item fade-in">
+          <div class="trust-icon">&#9968;</div>
+          <h4>Sikkim Sourced</h4>
+          <p>All fruits come from organic farms in the hills of Sikkim, India.</p>
+        </div>
+        <div class="trust-item fade-in">
+          <div class="trust-icon">&#10024;</div>
+          <h4>No Preservatives</h4>
+          <p>Gently dehydrated to preserve flavor without any chemical additives.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="Still Fresh Final Logo.png" alt="Still Fresh Naturals">
+          <p>Premium dehydrated fruits from the heart of Sikkim. Nature's sweetness, preserved for you.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="about.html">About</a>
+            <a href="cart.html">Cart</a>
+          </div>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <div class="footer-links">
+            <a href="#">hello@stillfresh.in</a>
+            <a href="#">+91 98765 43210</a>
+            <a href="#">Gangtok, Sikkim, India</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2026 Still Fresh. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/products-data.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
